@@ -465,7 +465,7 @@ with st.sidebar:
         Built by <strong style='color:#E6EDF3'>Sujith Suresh</strong><br>
         Product Operations Manager<br>
         <a href='https://linkedin.com/in/sujith-suresh' style='color:#58A6FF'>LinkedIn</a> ·
-        <a href='https://sujithsuresh.github.io' style='color:#58A6FF'>Portfolio</a>
+        <a href='https://sujithsuresh-803.github.io' style='color:#58A6FF'>Portfolio</a>
     </div>
     """, unsafe_allow_html=True)
 # ── MAIN CONTENT ──
@@ -740,7 +740,7 @@ with tab1:
             </div>
             """, unsafe_allow_html=True)
 
-        st.markdown("<br>**🎯 Improvements**")
+        st.markdown("**🎯 Improvements**")
         for imp in health.get('improvements', []):
             st.markdown(f"""
             <div style='display:flex; gap:8px; margin-bottom:8px; align-items:flex-start'>
